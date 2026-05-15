@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar HISTOVERSE - SKI Kelas X</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Gaya khusus untuk layout LMS */
+        .lms-container {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            min-height: calc(100vh - 70px);
+        }
+        .sidebar {
+            background: #f0f0f0;
+            padding: 20px;
+            border-right: 1px solid #ddd;
+            overflow-y: auto;
+        }
+        .main-content {
+            padding: 40px;
+            background: white;
+        }
+        .sidebar h4 { margin-bottom: 15px; color: var(--primary); }
+        .sidebar ul { list-style: none; }
+        .sidebar ul li { margin-bottom: 10px; }
+        .sidebar ul li a { 
+            text-decoration: none; 
+            color: var(--text-main); 
+            font-size: 0.9rem;
+        }
+        .sidebar ul li a:hover { color: var(--secondary); }
+        .content-area img { 
+            max-width: 100%; 
+            border-radius: 10px; 
+            margin: 20px 0; 
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 */
+            height: 0;
+            margin: 20px 0;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .lms-container { grid-template-columns: 1fr; }
+            .sidebar { height: auto; border-bottom: 1px solid #ddd; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">← Kembali ke Landing Page</a>
+        </div>
+    </nav>
+
+    <div class="lms-container">
+        <!-- Sidebar Menu Bab -->
+        <aside class="sidebar">
+            <h4>Daftar Materi</h4>
+            <ul>
+                <li><strong>Bab 1: Periode Makkah</strong>
+                    <ul>
+                        <li><a href="#">1.1 Kebudayaan Makkah</a></li>
+                        <li><a href="#">1.2 Strategi Dakwah</a></li>
+                    </ul>
+                </li>
+                <li><strong>Bab 2: Periode Madinah</strong></li>
+                <li><strong>Bab 3: Fathu Makkah</strong></li>
+                <li><strong>Bab 4: Khulafaur Rasyidin</strong></li>
+                <li><strong>Bab 5: Daulah Umayyah Damaskus</strong></li>
+                <li><strong>Bab 6: Daulah Umayyah Andalusia</strong></li>
+            </ul>
+        </aside>
+
+        <!-- Area Konten Utama -->
+        <main class="main-content">
+            <div class="content-area">
+                <h2>Bab 1: Perkembangan Islam Masa Rasulullah SAW Periode Makkah</h2>
+                <p>Membahas kondisi masyarakat Arab sebelum Islam (masa jahiliyah) yang ditandai dengan penyembahan berhala, kehidupan sosial yang bebas, serta budaya seperti berdagang, bersyair, dan menjunjung kehormatan suku.</p>
+                
+                <!-- Placeholder Gambar -->
+                <img src="https://i.ibb.co.com/1YWspr3B/unnamed-bab-1.png" alt="Kebudayaan Masyarakat Makkah Sebelum Islam">
+
+                <p>Selain itu dijelaskan strategi dakwah Rasulullah SAW di Makkah yang dilakukan secara sembunyi-sembunyi dan terang-terangan.</p>
+
+                <!-- Placeholder Video/Embed -->
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/INgXVNFWmH0" frameborder="0" allowfullscreen></iframe>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <a href="https://forms.gle/oKsBVARUxe2HvimPA" target="_blank" class="btn btn-primary">Kerjakan Kuis Bab 1</a>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
